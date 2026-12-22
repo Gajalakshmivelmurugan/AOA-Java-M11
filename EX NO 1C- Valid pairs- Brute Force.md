@@ -33,8 +33,8 @@ x if x >= 0.
 ```
 /*
 Program to count valid pairs with absolute difference k using Brute Force
-Developed by: HARIHARAN J
-Register Number: 212223240047
+Developed by: Gajalakshmi V
+Register Number: 212223040047
 */
 import java.util.Scanner;
 public class CountPairsWithDifference {
