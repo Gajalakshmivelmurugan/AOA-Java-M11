@@ -29,8 +29,8 @@ The overall run time complexity should be O(log (m+n)).
 ```
 /*
 Program to find the median of two sorted arrays using Divide and Conquer
-Developed by: HARIHARAN J
-Register Number: 212223240047
+Developed by: Gajalakshmi V
+Register Number: 212223040047
 */
 import java.util.Scanner;
 
