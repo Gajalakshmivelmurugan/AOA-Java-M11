@@ -21,8 +21,8 @@ To Write a Java program that takes an integer input N from the user and prints a
 ```
 /*
 Program to print numbers from 1 to N
-Developed by: HARIHARAN J
-Register Number: 212223240047
+Developed by: Gajalakshmi V
+Register Number: 212223040047
 */
 import java.util.Scanner;
 public class PrintNumbers {
