@@ -23,8 +23,8 @@ An integer n is a power of two, if there exists an integer x such that n == 2x.
 ```
 /*
 Program to check if an integer is a power of two
-Developed by: HARIHARAN J
-Register Number: 212223240047
+Developed by: Gajalakshmi V
+Register Number: 212223040047
 */
 import java.util.Scanner;
 public class Solution {
